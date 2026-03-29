@@ -1,0 +1,11 @@
+{
+  "name": "manzil",
+  "version": "1.0.0",
+  "description": "Manzil is a web-based diagnostic platform that identifies precise skill gaps in school-aged students (Grade 1–10) across all major subjects. Unlike generic practice apps, Manzil models each curriculum as a knowledge dependency graph and uses an adaptive questioning engine to pinpoint the exact concept node where a student's understanding breaks down — in as few as 8–12 questions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "im.zk",
+  "license": "ISC"
+}
